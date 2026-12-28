@@ -3,6 +3,7 @@
 ## Unreleased
 
   * Handle blank `HTTP_PROXY`/`HTTPS_PROXY` environment variables as if they were not set
+  * Use the default certificate chain depth of OTP when downloading esbuild, instead of limiting it to 2
 
 ## v0.10.1 (2026-10-19)
 
